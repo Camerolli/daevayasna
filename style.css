@@ -1,1 +1,167 @@
 
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f3ebdd;
+    color: #25252b;
+    font-family: Georgia, serif;
+    line-height: 1.7;
+}
+
+/* HEADER */
+
+header {
+    background-color: #09234a;
+    color: white;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #00d5d5;
+}
+
+/* HERO */
+
+.hero {
+    background-color: #09234a;
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.eyebrow {
+    color: #00d5d5;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 9vw, 76px);
+    letter-spacing: 8px;
+    margin: 20px 0;
+}
+
+.subtitle {
+    max-width: 600px;
+    margin: 0 auto 35px;
+    color: #d2dfed;
+}
+
+.explore-button {
+    display: inline-block;
+    background-color: #00d5d5;
+    color: #09234a;
+    padding: 13px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* INTRODUCTION */
+
+.introduction {
+    max-width: 850px;
+    margin: auto;
+    padding: 70px 25px;
+    text-align: center;
+}
+
+h2 {
+    color: #0047ab;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* CATEGORIES */
+
+.categories {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 35px auto;
+}
+
+.category {
+    background-color: white;
+    border: 1px solid #d4af37;
+    padding: 30px;
+    color: #25252b;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.category:hover {
+    background-color: #e0f5f3;
+    transform: translateY(-3px);
+}
+
+.category h3 {
+    color: #0047ab;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #09234a;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
